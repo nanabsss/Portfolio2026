@@ -1,0 +1,233 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    width: 100vw;
+    background-color: rgba(0, 0, 0, 0.747); 
+    height: 65px;   
+    align-content: center;
+    justify-content: center ;
+    position: fixed;
+}
+.navbar ul{
+    display: flex;
+    flex-direction: row;
+    margin-left: 15px;
+}
+.navbar ul li{
+    display: flex;
+}
+.navbar ul li img{
+    height: 40px;
+    margin-left: 20px;
+    margin-right: 20px;
+    align-self: center;
+    justify-self: center;
+}
+.nav-item{
+    text-decoration: none;
+    color: white;
+    margin-left: 20px;
+    margin-right: 20px;
+    font-size: 20px;
+    align-self: center;
+}
+.albumCover{
+    width: 250px;
+    margin-bottom: 50px;
+    margin-top: 30px;
+}
+.normal{
+    background-color: white;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    height: 100vh;
+    align-items: center;
+    justify-content: space-evenly;
+    text-align: center;
+    /* background-color: #000000; */
+}
+body{
+    background-color: black;
+    background-image: url("../assets/bg.png");  
+    background-size: 100%;
+    background-repeat: no-repeat;
+    color: whitesmoke;
+    font-family: "Outfit", sans-serif;
+}
+.titulo{
+    font-size: 35px;    
+}
+.title{
+    font-size: calc(10px+3vw);
+}
+.title p{
+    font-size: calc(10px+1vw);
+}
+.countdown{
+    display: flex;
+    width: 35vw;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.countdown h1{
+    font-size: calc(10px+8vw);
+}
+.botao{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.button{
+    background-color: whitesmoke;
+    color: black;
+    padding: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    cursor: pointer;
+    border: solid 2px whitesmoke;
+    border-radius: 10px;
+    transition: color 0.5s ease;
+    transition: background-color 0.5s ease;
+}
+.button:hover{
+    background-color: black;
+    color: whitesmoke;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.pagina {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+ 
+.card {
+    width: 600px;
+    max-width: 90%;
+    background-color: #17191a;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(200, 255, 0, 0.15);
+    text-align: center;
+}
+ 
+.card h1 {
+    color: white;
+    margin-bottom: 10px;
+}
+ 
+.card p {
+    color: #dddddd;
+    line-height: 1.6;
+}
+ 
+.card form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-top: 25px;
+}
+ 
+.card label {
+    color: white;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+ 
+.card input,
+.card textarea,
+.card select {
+    font-family: "Outfit", sans-serif;
+    font-size: 15px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    background-color: #292d2e;
+    color: white;
+}
+ 
+.card textarea {
+    height: 120px;
+    resize: vertical;
+}
+ 
+.card select {
+    cursor: pointer;
+}
+ 
+.card button {
+    margin-top: 25px;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background-color: #dfff00;
+    color: #17191a;
+    font-family: "Outfit", sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+}
+ 
+.card button:hover {
+    opacity: 0.8;
+}
+ 
+.link-ticket,
+.botao-voltar {
+    display: inline-block;
+    margin-top: 20px;
+    color: #dfff00;
+    text-decoration: none;
+}
+ 
+.link-ticket:hover,
+.botao-voltar:hover {
+    text-decoration: underline;
+}
+ 
+ 
+/* PAGINA DE INFORMACOES */
+ 
+.info {
+    max-width: 700px;
+}
+ 
+.info-cover {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+ 
+.info h1 {
+    margin-bottom: 25px;
+}
+ 
+.info p {
+    text-align: justify;
+    margin-bottom: 18px;
+}
+ 
+@media (max-width: 600px) {
+ 
+    .card {
+        padding: 25px;
+    }
+ 
+    .info-cover {
+        width: 180px;
+        height: 180px;
+    }
+ 
+}
